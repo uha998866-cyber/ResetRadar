@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="theme-color" content="#faf9fc">
+ <meta name="color-scheme" content="light dark">
+ <title>Reset Radar · Codex 额度监控</title>
+ <link rel="icon" href="/logo.svg">
+ <link rel="stylesheet" href="/style.css">
+ <script defer src="/app.js"></script>
+</head>
+<body>
+<header class="top">
+ <div class="wrap top-inner">
+  <a class="logo" href="#overview"><img src="/logo.svg" alt="" width="36" height="36">Reset Radar</a>
+  <nav aria-label="主导航">
+   <a href="#overview" id="nav-home" aria-current="page">监控概览</a>
+   <a href="#history" id="nav-history">历史记录</a>
+   <button data-action="rules">判断规则</button>
+  </nav>
+  <div class="utilities">
+   <label class="zone" title="选择发言及检查时间的时区"><span data-icon="globe"></span><span id="zoneLabel">北京时间</span><span data-icon="down"></span>
+    <select id="zone" aria-label="显示时区"><option value="Asia/Shanghai">北京时间 (UTC+8)</option><option value="America/Los_Angeles">美西时间 (PT)</option><option value="UTC">协调世界时 (UTC)</option></select>
+   </label>
+   <button class="icon-button theme" id="theme" aria-label="切换至深色模式" title="切换至深色模式"><span data-icon="moon"></span></button>
+   <span class="separator"></span>
+   <button class="notify" data-action="notify"><span data-icon="bell"></span><span id="notifyLabel">开启提醒</span></button>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <noscript>当前状态未知。请启用 JavaScript 查看公开快照。</noscript>
+ <section class="hero" id="hero" aria-labelledby="outlook">
+  <div class="hero-art"></div>
+  <div class="hero-inner">
+   <div class="eyebrow"><span data-icon="radio"></span>Codex 额度监控</div>
+   <h1 id="outlook" aria-live="polite">当前状态未知</h1>
+   <div id="description">正在检查来源和发言时间…</div>
+   <div class="hero-bottom" id="basis"></div>
+  </div>
+ </section>
+ <section id="historyTop" hidden>
+  <h1>历史记录</h1>
+  <p>按发言日期查看 @thsottiaux 的公开动态。归档可能不全，历史预告不代表当前安排。</p>
+ </section>
+ <div class="layout">
+  <section class="card stream" aria-label="Tibo 公开发言">
+   <div class="card-header">
+    <h2><span data-icon="pulse"></span><span id="streamTitle">Tibo 发言动态</span></h2>
+    <div class="feed-tools">
+     <button class="icon-button" data-action="search" title="搜索发言" aria-label="搜索发言" aria-expanded="false"><span data-icon="search"></span></button>
+     <label class="filter"><span data-icon="filter"></span><span id="filterLabel">重置相关</span><span data-icon="down"></span>
+      <select aria-label="筛选发言类型" id="category">
+       <option value="relevant">重置相关</option><option value="all">全部发言</option><option value="plan">重置预告</option><option value="hint">可能暗示</option><option value="reported">完成声明</option><option value="banked">储备重置</option><option value="cancel">取消或延期</option><option value="other">其他发言</option>
+      </select>
+     </label>
+    </div>
+   </div>
+   <div id="searchBar" class="searchbar" hidden>
+    <label class="input"><span data-icon="search"></span><input type="search" autocomplete="off" placeholder="搜索原文、译文或帖子 ID" id="query" aria-label="关键词"></label>
+    <input type="date" class="input" id="date" aria-label="按发言日期筛选">
+    <button class="text-button" data-action="clear">清除</button>
+   </div>
+   <div id="list" aria-busy="true"><div class="empty">正在读取发言记录…</div></div>
+   <div class="more" id="more"></div>
+  </section>
+  <aside>
+   <section class="card monitor">
+    <div class="card-header">
+     <h2><span data-icon="activity"></span>监控状态</h2>
+     <button class="status" id="health" data-action="sources"><i></i>检查中</button>
+    </div>
+    <dl id="stats"></dl>
+    <button class="refresh" id="refresh" data-action="refresh"><span data-icon="refresh"></span><span id="refreshLabel">立即检查</span></button>
+    <div id="checkNote" hidden></div>
+   </section>
+   <section class="card calendar">
+    <div class="card-header">
+     <h2><span data-icon="calendar"></span>发言日历</h2>
+     <div id="monthCtrl"><button class="icon-button" data-action="prev" aria-label="上个月"><span data-icon="left"></span></button><button id="month" data-action="today" title="返回本月"></button><button class="icon-button" data-action="next" aria-label="下个月"><span data-icon="right"></span></button></div>
+    </div>
+    <div class="week"><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div>
+    <div id="days"></div>
+    <div class="legend"><span><i></i>重置相关发言</span><span><i></i>其他发言</span></div>
+   </section>
+   <section class="card sources">
+    <div class="card-header"><h2><span data-icon="database"></span>数据来源</h2><button class="text-button" data-action="sources">详情 <span data-icon="right"></span></button></div>
+    <p><a href="https://codex-reset.com/" target="_blank" rel="noreferrer">Data: codex-reset.com</a> · <a href="https://codex-resets.com/" target="_blank" rel="noreferrer">Codex Resets</a></p>
+    <p>通过第三方公开数据核对 X 发言和日程，可能存在延迟或遗漏。</p>
+   </section>
+  </aside>
+ </div>
+ <footer><div><img src="/logo.svg" width="22" height="22" alt="">Reset Radar</div><span>独立监控工具，个人额度请以 <a href="https://chatgpt.com/codex/settings/usage" target="_blank" rel="noreferrer">Codex 用量页 <span data-icon="external"></span></a> 为准。</span></footer>
+</main>
+<dialog id="dialog" aria-labelledby="dialogTitle">
+ <div class="modal-top"><h2 id="dialogTitle"></h2><button class="icon-button" data-action="close" aria-label="关闭"><span data-icon="close"></span></button></div>
+ <div id="dialogContent"></div>
+</dialog>
+<div role="status" aria-live="polite" id="toast" hidden></div>
+</body>
+</html>
