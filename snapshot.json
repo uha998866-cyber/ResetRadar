@@ -1,25 +1,58 @@
 {
- "feedAt": "2026-12-26T20:08:12Z",
- "statusAt": "2026-12-26T20:09:22Z",
- "expiresAt": "2026-12-26T21:11:17Z",
+ "feedAt": "2026-12-26T23:42:12Z",
+ "statusAt": "2026-12-26T23:42:12Z",
+ "expiresAt": "2026-12-27T00:43:58Z",
  "feedOk": true,
  "statusOk": true,
  "feedReason": "",
  "statusReason": "",
  "reason": "",
  "decision": {
-  "kind": "scheduled",
-  "reason": "两个公开来源指向同一条限时预告，实际到账请以账户为准。",
-  "postId": "2136595292728484104",
-  "deadline": "2026-12-27T00:00:00Z"
+  "kind": "pending",
+  "reason": "未核实到仍然有效的重置预告。",
+  "postId": null,
+  "deadline": null
  },
  "schema": "reset-radar-v1",
  "source": "https://codex-reset.com/",
- "now": "2026-12-26T20:10:18Z",
- "nextCheckAt": "2026-12-26T20:17:00Z",
- "checkedAt": "2026-12-26T20:10:18Z",
- "lastSuccessAt": "2026-12-26T20:10:18Z",
+ "now": "2026-12-26T23:42:59Z",
+ "nextCheckAt": "2026-12-27T00:17:00Z",
+ "checkedAt": "2026-12-26T23:42:59Z",
+ "lastSuccessAt": "2026-12-26T23:42:59Z",
  "posts": [
+  {
+   "id": "2136951193494839677",
+   "at": "2026-12-26T22:24:01Z",
+   "text": "@javpixel_art You have 10 mins",
+   "zh": "@javpixel_art 你还有 10 分钟",
+   "url": "https://x.com/thsottiaux/status/2136951193494839677",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2136950577896870018",
+   "at": "2026-12-26T22:21:35Z",
+   "text": "Give it 15 mins, should be all set",
+   "zh": "再等15分钟，应该就都准备好了",
+   "url": "https://x.com/thsottiaux/status/2136950577896870018",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": false
+  },
+  {
+   "id": "2136950463580999714",
+   "at": "2026-12-26T22:21:07Z",
+   "text": "It is time",
+   "zh": "时间到了",
+   "url": "https://x.com/thsottiaux/status/2136950463580999714",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": false
+  },
   {
    "id": "2136896907243102428",
    "at": "2026-12-26T18:48:18Z",
@@ -1001,9 +1034,9 @@
   }
  ],
  "watermarks": {
-  "feed": "2026-12-26T20:08:12Z",
-  "newest": "2026-12-26T18:48:18Z",
-  "status": "2026-12-26T20:09:22Z"
+  "feed": "2026-12-26T23:42:12Z",
+  "newest": "2026-12-26T22:24:01Z",
+  "status": "2026-12-26T23:42:12Z"
  },
- "allowedAt": "2026-12-26T20:11:17.718361+00:00"
+ "allowedAt": "2026-12-26T23:43:58.776514+00:00"
 }
