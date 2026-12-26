@@ -1,7 +1,7 @@
 {
- "feedAt": "2026-12-26T15:26:12Z",
- "statusAt": "2026-12-26T15:27:58Z",
- "expiresAt": "2026-12-26T16:29:38Z",
+ "feedAt": "2026-12-26T20:08:12Z",
+ "statusAt": "2026-12-26T20:09:22Z",
+ "expiresAt": "2026-12-26T21:11:17Z",
  "feedOk": true,
  "statusOk": true,
  "feedReason": "",
@@ -15,11 +15,22 @@
  },
  "schema": "reset-radar-v1",
  "source": "https://codex-reset.com/",
- "now": "2026-12-26T15:28:38Z",
- "nextCheckAt": "2026-12-26T16:17:00Z",
- "checkedAt": "2026-12-26T15:28:38Z",
- "lastSuccessAt": "2026-12-26T15:28:38Z",
+ "now": "2026-12-26T20:10:18Z",
+ "nextCheckAt": "2026-12-26T20:17:00Z",
+ "checkedAt": "2026-12-26T20:10:18Z",
+ "lastSuccessAt": "2026-12-26T20:10:18Z",
  "posts": [
+  {
+   "id": "2136896907243102428",
+   "at": "2026-12-26T18:48:18Z",
+   "text": "@Aly12138 My job is to find the needles in the haystack",
+   "zh": "@Aly12138 我的工作就是在大海捞针",
+   "url": "https://x.com/thsottiaux/status/2136896907243102428",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
   {
    "id": "2136714611739308541",
    "at": "2026-12-26T06:43:56Z",
@@ -990,9 +1001,9 @@
   }
  ],
  "watermarks": {
-  "feed": "2026-12-26T15:26:12Z",
-  "newest": "2026-12-26T06:43:56Z",
-  "status": "2026-12-26T15:27:58Z"
+  "feed": "2026-12-26T20:08:12Z",
+  "newest": "2026-12-26T18:48:18Z",
+  "status": "2026-12-26T20:09:22Z"
  },
- "allowedAt": "2026-12-26T15:29:38.546770+00:00"
+ "allowedAt": "2026-12-26T20:11:17.718361+00:00"
 }
