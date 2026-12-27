@@ -1,7 +1,7 @@
 {
- "feedAt": "2026-12-26T23:42:12Z",
- "statusAt": "2026-12-26T23:42:12Z",
- "expiresAt": "2026-12-27T00:43:58Z",
+ "feedAt": "2026-12-27T05:51:12Z",
+ "statusAt": "2026-12-27T05:52:21Z",
+ "expiresAt": "2026-12-27T06:53:54Z",
  "feedOk": true,
  "statusOk": true,
  "feedReason": "",
@@ -9,17 +9,105 @@
  "reason": "",
  "decision": {
   "kind": "pending",
-  "reason": "未核实到仍然有效的重置预告。",
+  "reason": "近期提到了重置，但没有核实到明确有效的安排。",
   "postId": null,
   "deadline": null
  },
  "schema": "reset-radar-v1",
  "source": "https://codex-reset.com/",
- "now": "2026-12-26T23:42:59Z",
- "nextCheckAt": "2026-12-27T00:17:00Z",
- "checkedAt": "2026-12-26T23:42:59Z",
- "lastSuccessAt": "2026-12-26T23:42:59Z",
+ "now": "2026-12-27T05:52:54Z",
+ "nextCheckAt": "2026-12-27T06:17:00Z",
+ "checkedAt": "2026-12-27T05:52:54Z",
+ "lastSuccessAt": "2026-12-27T05:52:54Z",
  "posts": [
+  {
+   "id": "2137032230476333092",
+   "at": "2026-12-27T03:46:02Z",
+   "text": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
+   "zh": "假期正在考验我们的 GPU 集群。没想到大家竟然有这么多工作要做。",
+   "url": "https://x.com/thsottiaux/status/2137032230476333092",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": false
+  },
+  {
+   "id": "2137031908076986797",
+   "at": "2026-12-27T03:44:45Z",
+   "text": "@beffjezos We might have gotten carried away",
+   "zh": "@beffjezos 我们可能有点做得过头了",
+   "url": "https://x.com/thsottiaux/status/2137031908076986797",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2136996318010884315",
+   "at": "2026-12-27T01:23:20Z",
+   "text": "Better be on top of your token game with a name like that",
+   "zh": "既然起个这样的名字，最好在代币方面表现出色。",
+   "url": "https://x.com/thsottiaux/status/2136996318010884315",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2136995950824673692",
+   "at": "2026-12-27T01:21:52Z",
+   "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. https://t.co/kNRVie2zPr",
+   "zh": "Plus 重置遇到了一点问题，但现在已经完成了。明天还有另一个庆祝节日的活动。太平洋标准时间 (PST) 下午 4 点前落地。https://t.co/kNRVie2zPr",
+   "url": "https://x.com/thsottiaux/status/2136995950824673692",
+   "kind": "hint",
+   "reason": "提到了重置，但没有可核实的具体安排或完成声明。",
+   "source": "timeline",
+   "reply": false
+  },
+  {
+   "id": "2136995636528726368",
+   "at": "2026-12-27T01:20:37Z",
+   "text": "Was stuck, got through",
+   "zh": "卡住了，现在通过了",
+   "url": "https://x.com/thsottiaux/status/2136995636528726368",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2136995622184190262",
+   "at": "2026-12-27T01:20:34Z",
+   "text": "@SuperformerIbby @dawidziemba4 Was stuck, got through",
+   "zh": "@SuperformerIbby @dawidziemba4 卡住了，现在通过了",
+   "url": "https://x.com/thsottiaux/status/2136995622184190262",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2136995607223169235",
+   "at": "2026-12-27T01:20:30Z",
+   "text": "Was stuck, got through",
+   "zh": "卡住了，现在通过了",
+   "url": "https://x.com/thsottiaux/status/2136995607223169235",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2136995593327456383",
+   "at": "2026-12-27T01:20:27Z",
+   "text": "Was stuck, got through",
+   "zh": "卡住了，现在通过了",
+   "url": "https://x.com/thsottiaux/status/2136995593327456383",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
   {
    "id": "2136951193494839677",
    "at": "2026-12-26T22:24:01Z",
@@ -1034,9 +1122,9 @@
   }
  ],
  "watermarks": {
-  "feed": "2026-12-26T23:42:12Z",
-  "newest": "2026-12-26T22:24:01Z",
-  "status": "2026-12-26T23:42:12Z"
+  "feed": "2026-12-27T05:51:12Z",
+  "newest": "2026-12-27T03:46:02Z",
+  "status": "2026-12-27T05:52:21Z"
  },
- "allowedAt": "2026-12-26T23:43:58.776514+00:00"
+ "allowedAt": "2026-12-27T05:53:54.528308+00:00"
 }
