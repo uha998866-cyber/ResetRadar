@@ -1,7 +1,7 @@
 {
- "feedAt": "2026-12-27T13:25:12Z",
- "statusAt": "2026-12-27T13:27:54Z",
- "expiresAt": "2026-12-27T14:28:55Z",
+ "feedAt": "2026-12-27T18:52:12Z",
+ "statusAt": "2026-12-27T18:54:28Z",
+ "expiresAt": "2026-12-27T19:55:28Z",
  "feedOk": true,
  "statusOk": true,
  "feedReason": "",
@@ -15,10 +15,10 @@
  },
  "schema": "reset-radar-v1",
  "source": "https://codex-reset.com/",
- "now": "2026-12-27T13:27:55Z",
- "nextCheckAt": "2026-12-27T14:17:00Z",
- "checkedAt": "2026-12-27T13:27:55Z",
- "lastSuccessAt": "2026-12-27T13:27:55Z",
+ "now": "2026-12-27T18:54:29Z",
+ "nextCheckAt": "2026-12-27T19:17:00Z",
+ "checkedAt": "2026-12-27T18:54:29Z",
+ "lastSuccessAt": "2026-12-27T18:54:29Z",
  "posts": [
   {
    "id": "2137032230476333092",
@@ -1122,9 +1122,9 @@
   }
  ],
  "watermarks": {
-  "feed": "2026-12-27T13:25:12Z",
+  "feed": "2026-12-27T18:52:12Z",
   "newest": "2026-12-27T03:46:02Z",
-  "status": "2026-12-27T13:27:54Z"
+  "status": "2026-12-27T18:54:28Z"
  },
- "allowedAt": "2026-12-27T13:28:55.269381+00:00"
+ "allowedAt": "2026-12-27T18:55:28.601337+00:00"
 }
