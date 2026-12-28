@@ -1,25 +1,36 @@
 {
- "feedAt": "2026-12-27T22:53:12Z",
- "statusAt": "2026-12-27T22:54:07Z",
- "expiresAt": "2026-12-27T23:55:53Z",
+ "feedAt": "2026-12-28T02:50:12Z",
+ "statusAt": "2026-12-28T02:52:53Z",
+ "expiresAt": "2026-12-28T03:53:53Z",
  "feedOk": true,
  "statusOk": true,
  "feedReason": "",
  "statusReason": "",
  "reason": "",
  "decision": {
-  "kind": "pending",
-  "reason": "近期提到了重置，但没有核实到明确有效的安排。",
+  "kind": "none",
+  "reason": "近 24 小时内未发现有效的重置预告。",
   "postId": null,
   "deadline": null
  },
  "schema": "reset-radar-v1",
  "source": "https://codex-reset.com/",
- "now": "2026-12-27T22:54:53Z",
- "nextCheckAt": "2026-12-27T23:17:00Z",
- "checkedAt": "2026-12-27T22:54:53Z",
- "lastSuccessAt": "2026-12-27T22:54:53Z",
+ "now": "2026-12-28T02:52:54Z",
+ "nextCheckAt": "2026-12-28T03:17:00Z",
+ "checkedAt": "2026-12-28T02:52:54Z",
+ "lastSuccessAt": "2026-12-28T02:52:54Z",
  "posts": [
+  {
+   "id": "2137338978378641753",
+   "at": "2026-12-28T00:04:56Z",
+   "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+   "zh": "在今天 PST 下午 4 点，某个按钮被按下了。世界需要 10-15 分钟才能察觉。",
+   "url": "https://x.com/thsottiaux/status/2137338978378641753",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": false
+  },
   {
    "id": "2137032230476333092",
    "at": "2026-12-27T03:46:02Z",
@@ -1122,9 +1133,9 @@
   }
  ],
  "watermarks": {
-  "feed": "2026-12-27T22:53:12Z",
-  "newest": "2026-12-27T03:46:02Z",
-  "status": "2026-12-27T22:54:07Z"
+  "feed": "2026-12-28T02:50:12Z",
+  "newest": "2026-12-28T00:04:56Z",
+  "status": "2026-12-28T02:52:53Z"
  },
- "allowedAt": "2026-12-27T22:55:53.298841+00:00"
+ "allowedAt": "2026-12-28T02:53:53.454500+00:00"
 }
