@@ -1,25 +1,69 @@
 {
- "feedAt": "2026-12-28T22:33:12Z",
- "statusAt": "2026-12-28T22:33:35Z",
- "expiresAt": "2026-12-28T23:35:27Z",
+ "feedAt": "2026-12-29T04:38:12Z",
+ "statusAt": "2026-12-29T04:39:09Z",
+ "expiresAt": "2026-12-29T05:41:04Z",
  "feedOk": true,
  "statusOk": true,
  "feedReason": "",
  "statusReason": "",
  "reason": "",
  "decision": {
-  "kind": "none",
-  "reason": "近 24 小时内未发现有效的重置预告。",
+  "kind": "pending",
+  "reason": "发言与预告日程未能相互印证，暂不显示重置时间。",
   "postId": null,
   "deadline": null
  },
  "schema": "reset-radar-v1",
  "source": "https://codex-reset.com/",
- "now": "2026-12-28T22:34:27Z",
- "nextCheckAt": "2026-12-28T23:17:00Z",
- "checkedAt": "2026-12-28T22:34:27Z",
- "lastSuccessAt": "2026-12-28T22:34:27Z",
+ "now": "2026-12-29T04:40:04Z",
+ "nextCheckAt": "2026-12-29T05:17:00Z",
+ "checkedAt": "2026-12-29T04:40:04Z",
+ "lastSuccessAt": "2026-12-29T04:40:04Z",
  "posts": [
+  {
+   "id": "2137718503365054966",
+   "at": "2026-12-29T01:13:02Z",
+   "text": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half the tokens.\n\nThe text hasn't changed. Only the machine reading it has.\n\nYou see, there is no universal token.\n\nAnd yet, entire industries are comparing the price of a million of them.\n\nBut we're barely scratching the surface.\n\nWhat if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question?\n\nOne model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning.\n\nNow throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent.\n\nSuddenly, that cheap million tokens doesn't look so cheap anymore.\n\nYou've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. \n\nNow tell me… what exactly have you been optimizing for?",
+   "zh": "还在吗？ 很好。 你以为你数的是 token 吗？ お誕生日おめでとう 生日快乐。 27 字节。 GPT-3 中是 14 个 token。 GPT-4 中是 9 个 token。 同样的消息。同样的字节。Token 数量却几乎减少了一半。 文本没有改变。改变的只有读取它的机器。 你看，并不存在通用的 token。 然而，整个行业都在比较每百万个 token 的价格。 但我们现在仅仅是触及了皮毛。 如果我告诉你，即使每个模型都使用完全相同的分词器，你问的问题仍然是错误的呢？ 一个模型需要 1,000 个 token 来解决一个问题。另一个需要 10,000 个。第三个需要 500 个，却做错了，并让你回到起点。 现在再加上推理、工具调用、重试，以及自主智能体偶尔出现的无限循环。 突然间，那廉价的一百万个 token 看起来就不那么便宜了。 你一直在问一个 token 多少钱。你应该问的是成功完成一项任务需要多少钱。 现在告诉我……你到底一直在优化什么？",
+   "url": "https://x.com/thsottiaux/status/2137718503365054966",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": false
+  },
+  {
+   "id": "2137716780995125550",
+   "at": "2026-12-29T01:06:12Z",
+   "text": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how deep the token rabbit hole goes. And teach you a thing or two about task efficiency while we're at it.",
+   "zh": "@neerajjj6785 我给你一个选择。如果你吃下蓝色药丸，你将忘记所有关于 token 的事情，回到你那幸福而可爱的生活中。如果你吃下红色药丸，我会让你看看 token 的深渊到底有多深。顺便还会教你一两招关于任务效率的技巧。",
+   "url": "https://x.com/thsottiaux/status/2137716780995125550",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2137714741552595054",
+   "at": "2026-12-29T00:58:05Z",
+   "text": "We will reset again tomorrow",
+   "zh": "我们明天会再次重置",
+   "url": "https://x.com/thsottiaux/status/2137714741552595054",
+   "kind": "plan",
+   "reason": "发言提到了未来的重置安排，是否有效还要核对时间和后续更新。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2137685978311720999",
+   "at": "2026-12-28T23:03:48Z",
+   "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+   "zh": "我们曾考虑过发送一些间谍软件，但现在我们决定按原计划行事，在太平洋标准时间下午 4 点前发布重置。请享用。",
+   "url": "https://x.com/thsottiaux/status/2137685978311720999",
+   "kind": "plan",
+   "reason": "发言提到了未来的重置安排，是否有效还要核对时间和后续更新。",
+   "source": "timeline",
+   "reply": false
+  },
   {
    "id": "2137338978378641753",
    "at": "2026-12-28T00:04:56Z",
@@ -1133,9 +1177,9 @@
   }
  ],
  "watermarks": {
-  "feed": "2026-12-28T22:33:12Z",
-  "newest": "2026-12-28T00:04:56Z",
-  "status": "2026-12-28T22:33:35Z"
+  "feed": "2026-12-29T04:38:12Z",
+  "newest": "2026-12-29T01:13:02Z",
+  "status": "2026-12-29T04:39:09Z"
  },
- "allowedAt": "2026-12-28T22:35:27.030493+00:00"
+ "allowedAt": "2026-12-29T04:41:04.387952+00:00"
 }
