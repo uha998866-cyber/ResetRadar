@@ -1,7 +1,7 @@
 {
- "feedAt": "2026-12-29T13:35:12Z",
- "statusAt": "2026-12-29T13:36:43Z",
- "expiresAt": "2026-12-29T14:37:56Z",
+ "feedAt": "2026-12-29T21:14:12Z",
+ "statusAt": "2026-12-29T21:14:39Z",
+ "expiresAt": "2026-12-29T22:16:15Z",
  "feedOk": true,
  "statusOk": true,
  "feedReason": "",
@@ -15,11 +15,22 @@
  },
  "schema": "reset-radar-v1",
  "source": "https://codex-reset.com/",
- "now": "2026-12-29T13:36:56Z",
- "nextCheckAt": "2026-12-29T14:17:00Z",
- "checkedAt": "2026-12-29T13:36:56Z",
- "lastSuccessAt": "2026-12-29T13:36:56Z",
+ "now": "2026-12-29T21:15:15Z",
+ "nextCheckAt": "2026-12-29T21:17:00Z",
+ "checkedAt": "2026-12-29T21:15:15Z",
+ "lastSuccessAt": "2026-12-29T21:15:15Z",
  "posts": [
+  {
+   "id": "2137980066672112019",
+   "at": "2026-12-29T18:32:24Z",
+   "text": "Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?",
+   "zh": "早上好。明年年初我们应该首先改进什么？有什么是更复杂或者运行不太符合预期的吗？",
+   "url": "https://x.com/thsottiaux/status/2137980066672112019",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": false
+  },
   {
    "id": "2137718503365054966",
    "at": "2026-12-29T01:13:02Z",
@@ -1177,9 +1188,9 @@
   }
  ],
  "watermarks": {
-  "feed": "2026-12-29T13:35:12Z",
-  "newest": "2026-12-29T01:13:02Z",
-  "status": "2026-12-29T13:36:43Z"
+  "feed": "2026-12-29T21:14:12Z",
+  "newest": "2026-12-29T18:32:24Z",
+  "status": "2026-12-29T21:14:39Z"
  },
- "allowedAt": "2026-12-29T13:37:56.123163+00:00"
+ "allowedAt": "2026-12-29T21:16:15.556624+00:00"
 }
