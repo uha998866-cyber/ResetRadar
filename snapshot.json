@@ -1,7 +1,7 @@
 {
- "feedAt": "2026-12-30T17:40:12Z",
- "statusAt": "2026-12-30T17:41:29Z",
- "expiresAt": "2026-12-30T18:43:17Z",
+ "feedAt": "2026-12-30T23:38:12Z",
+ "statusAt": "2026-12-30T23:40:01Z",
+ "expiresAt": "2026-12-31T00:41:25Z",
  "feedOk": true,
  "statusOk": true,
  "feedReason": "",
@@ -15,11 +15,88 @@
  },
  "schema": "reset-radar-v1",
  "source": "https://codex-reset.com/",
- "now": "2026-12-30T17:42:17Z",
- "nextCheckAt": "2026-12-30T18:17:00Z",
- "checkedAt": "2026-12-30T17:42:17Z",
- "lastSuccessAt": "2026-12-30T17:42:17Z",
+ "now": "2026-12-30T23:40:25Z",
+ "nextCheckAt": "2026-12-31T00:17:00Z",
+ "checkedAt": "2026-12-30T23:40:25Z",
+ "lastSuccessAt": "2026-12-30T23:40:25Z",
  "posts": [
+  {
+   "id": "2138418160546218012",
+   "at": "2026-12-30T23:33:14Z",
+   "text": "A couple things!\n\n- Luna is by itself very cheap (80 times less on a per token basis).\n- You are showing the messages part of the dashboard, not the usage part. I doubt that this is translating into much usage, it should be ~ 0.1% of total weekly usage.\n- The increase is due to Luna being used for progress labels, which are update summaries shown while the main thread is going and we made some changes to it recently where it is more frequent for long tasks.\n\nAnd I think that should all in all answer your concerns.",
+   "zh": "有几点说明！ - Luna 本身非常便宜（按 token 计算要便宜 80 倍）。 - 你展示的是仪表板的消息部分，而不是使用量部分。我怀疑这不会转化为多少使用量，它应该仅占每周总使用量的 ~ 0.1%。 - 增长是因为 Luna 被用于进度标签，即在主线程运行时显示的更新摘要，我们最近对其进行了更改，使其在长任务中出现的频率更高。 我认为总的来说这应该能解答你的疑虑。",
+   "url": "https://x.com/thsottiaux/status/2138418160546218012",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2138401327361507837",
+   "at": "2026-12-30T22:26:20Z",
+   "text": "@ishuagra02 Just chit chatting with Taelin to see how we can help. But let's get you 100k followers shall we",
+   "zh": "@ishuagra02 只是在和 Taelin 闲聊，看看我们能提供什么帮助。不过，让我们帮你涨到 100k 粉丝，好吗？",
+   "url": "https://x.com/thsottiaux/status/2138401327361507837",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2138400778054504849",
+   "at": "2026-12-30T22:24:09Z",
+   "text": "Thank you codex",
+   "zh": "谢谢 codex",
+   "url": "https://x.com/thsottiaux/status/2138400778054504849",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2138396989427707926",
+   "at": "2026-12-30T22:09:06Z",
+   "text": "@RichardAGetz We use Luna for generating the titles and other small tasks that are unrelated to your main agent and its functioning.",
+   "zh": "@RichardAGetz 我们使用 Luna 来生成标题和其他与您的主代理及其功能无关的小任务。",
+   "url": "https://x.com/thsottiaux/status/2138396989427707926",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2138392508099121291",
+   "at": "2026-12-30T21:51:17Z",
+   "text": "@jxnlco Do you need to @ tag?",
+   "zh": "@jxnlco 你需要 @ 标记吗？",
+   "url": "https://x.com/thsottiaux/status/2138392508099121291",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2138391633905508386",
+   "at": "2026-12-30T21:47:49Z",
+   "text": "@rileybrown Team has been super hard at it. Improved a lot over the last month. Tell us if there is more you think we should push on, there are still two days in 2026.",
+   "zh": "@rileybrown 团队一直非常努力。在过去的一个月里有了很大进步。如果你们认为还有哪些方面我们需要进一步发力，请告诉我们，2026年还剩两天。",
+   "url": "https://x.com/thsottiaux/status/2138391633905508386",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2138391202001297668",
+   "at": "2026-12-30T21:46:06Z",
+   "text": "Really stunning. Sad you can't ride the bikes.",
+   "zh": "真的很美。可惜不能骑自行车。",
+   "url": "https://x.com/thsottiaux/status/2138391202001297668",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
   {
    "id": "2138187410047631381",
    "at": "2026-12-30T08:16:18Z",
@@ -1265,9 +1342,9 @@
   }
  ],
  "watermarks": {
-  "feed": "2026-12-30T17:40:12Z",
-  "newest": "2026-12-30T08:16:18Z",
-  "status": "2026-12-30T17:41:29Z"
+  "feed": "2026-12-30T23:38:12Z",
+  "newest": "2026-12-30T23:33:14Z",
+  "status": "2026-12-30T23:40:01Z"
  },
- "allowedAt": "2026-12-30T17:43:17.148569+00:00"
+ "allowedAt": "2026-12-30T23:41:25.164720+00:00"
 }
