@@ -1,7 +1,7 @@
 {
- "feedAt": "2026-12-30T01:54:12Z",
- "statusAt": "2026-12-30T01:56:42Z",
- "expiresAt": "2026-12-30T02:57:52Z",
+ "feedAt": "2026-12-30T09:23:12Z",
+ "statusAt": "2026-12-30T09:24:48Z",
+ "expiresAt": "2026-12-30T10:25:59Z",
  "feedOk": true,
  "statusOk": true,
  "feedReason": "",
@@ -15,11 +15,44 @@
  },
  "schema": "reset-radar-v1",
  "source": "https://codex-reset.com/",
- "now": "2026-12-30T01:56:52Z",
- "nextCheckAt": "2026-12-30T02:17:00Z",
- "checkedAt": "2026-12-30T01:56:52Z",
- "lastSuccessAt": "2026-12-30T01:56:52Z",
+ "now": "2026-12-30T09:24:59Z",
+ "nextCheckAt": "2026-12-30T10:17:00Z",
+ "checkedAt": "2026-12-30T09:24:59Z",
+ "lastSuccessAt": "2026-12-30T09:24:59Z",
  "posts": [
+  {
+   "id": "2138187410047631381",
+   "at": "2026-12-30T08:16:18Z",
+   "text": "Time of the day should not matter.\n\nIf you can share more details in DM on history on/off then can take a look with the team, it definitely influences behavior based on past feedback and trajectories, but what you’re describing sounds more drastic.\n\nIf you want to truly push it, ask to increase the configuration for max subagents to 16 or 32 and use ultra.",
+   "zh": "一天中的时间不应有影响。 如果你能在私信中分享更多关于历史记录开启/关闭状态的细节，我可以和团队一起查看。根据以往的反馈和轨迹，这确实会影响行为，但你所描述的情况听起来更为剧烈。 如果你想真正测试极限，请要求将最大子代理（max subagents）配置增加到 16 或 32，并使用 ultra 模型。",
+   "url": "https://x.com/thsottiaux/status/2138187410047631381",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": false
+  },
+  {
+   "id": "2138184585750180332",
+   "at": "2026-12-30T08:05:05Z",
+   "text": "@norbertbodziony Norbert, what’s going on, why does this have 5 data points, incomplete data and you’re running different tasks for different models. Confused.",
+   "zh": "@norbertbodziony Norbert，怎么回事？为什么这里只有 5 个数据点，数据不完整，而且你还在为不同的模型运行不同的任务。很困惑。",
+   "url": "https://x.com/thsottiaux/status/2138184585750180332",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2138183421675569180",
+   "at": "2026-12-30T08:00:27Z",
+   "text": "@VictorTaelin Hey Taelin. Let’s get you set up. See DM",
+   "zh": "@VictorTaelin 嘿 Taelin。让我们为你进行设置。请查看私信",
+   "url": "https://x.com/thsottiaux/status/2138183421675569180",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
   {
    "id": "2138087855608275015",
    "at": "2026-12-30T01:40:43Z",
@@ -1232,9 +1265,9 @@
   }
  ],
  "watermarks": {
-  "feed": "2026-12-30T01:54:12Z",
-  "newest": "2026-12-30T01:40:43Z",
-  "status": "2026-12-30T01:56:42Z"
+  "feed": "2026-12-30T09:23:12Z",
+  "newest": "2026-12-30T08:16:18Z",
+  "status": "2026-12-30T09:24:48Z"
  },
- "allowedAt": "2026-12-30T01:57:52.470708+00:00"
+ "allowedAt": "2026-12-30T09:25:59.257451+00:00"
 }
