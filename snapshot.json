@@ -1,25 +1,69 @@
 {
- "feedAt": "2026-12-29T21:14:12Z",
- "statusAt": "2026-12-29T21:14:39Z",
- "expiresAt": "2026-12-29T22:16:15Z",
+ "feedAt": "2026-12-30T01:54:12Z",
+ "statusAt": "2026-12-30T01:56:42Z",
+ "expiresAt": "2026-12-30T02:57:52Z",
  "feedOk": true,
  "statusOk": true,
  "feedReason": "",
  "statusReason": "",
  "reason": "",
  "decision": {
-  "kind": "pending",
-  "reason": "发言与预告日程未能相互印证，暂不显示重置时间。",
+  "kind": "none",
+  "reason": "近 24 小时内未发现有效的重置预告。",
   "postId": null,
   "deadline": null
  },
  "schema": "reset-radar-v1",
  "source": "https://codex-reset.com/",
- "now": "2026-12-29T21:15:15Z",
- "nextCheckAt": "2026-12-29T21:17:00Z",
- "checkedAt": "2026-12-29T21:15:15Z",
- "lastSuccessAt": "2026-12-29T21:15:15Z",
+ "now": "2026-12-30T01:56:52Z",
+ "nextCheckAt": "2026-12-30T02:17:00Z",
+ "checkedAt": "2026-12-30T01:56:52Z",
+ "lastSuccessAt": "2026-12-30T01:56:52Z",
  "posts": [
+  {
+   "id": "2138087855608275015",
+   "at": "2026-12-30T01:40:43Z",
+   "text": "@Orion_DesignsX ok",
+   "zh": "@Orion_DesignsX ok",
+   "url": "https://x.com/thsottiaux/status/2138087855608275015",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2138086935554113935",
+   "at": "2026-12-30T01:37:03Z",
+   "text": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. https://t.co/y5lmYA8Vbw",
+   "zh": "好的。我们正在进行中，将在太平洋标准时间下午6点前完成传播。这是近期最后一次更新了，请务必关注，祝大家节日快乐。https://t.co/y5lmYA8Vbw",
+   "url": "https://x.com/thsottiaux/status/2138086935554113935",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": false
+  },
+  {
+   "id": "2138064766333804799",
+   "at": "2026-12-30T00:08:58Z",
+   "text": "When is a good time?",
+   "zh": "什么时候比较合适？",
+   "url": "https://x.com/thsottiaux/status/2138064766333804799",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": false
+  },
+  {
+   "id": "2138024890246799435",
+   "at": "2026-12-29T21:30:31Z",
+   "text": "@AdamHoltererer Need this for groceries",
+   "zh": "@AdamHoltererer 买杂货需要这个",
+   "url": "https://x.com/thsottiaux/status/2138024890246799435",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
   {
    "id": "2137980066672112019",
    "at": "2026-12-29T18:32:24Z",
@@ -1188,9 +1232,9 @@
   }
  ],
  "watermarks": {
-  "feed": "2026-12-29T21:14:12Z",
-  "newest": "2026-12-29T18:32:24Z",
-  "status": "2026-12-29T21:14:39Z"
+  "feed": "2026-12-30T01:54:12Z",
+  "newest": "2026-12-30T01:40:43Z",
+  "status": "2026-12-30T01:56:42Z"
  },
- "allowedAt": "2026-12-29T21:16:15.556624+00:00"
+ "allowedAt": "2026-12-30T01:57:52.470708+00:00"
 }
