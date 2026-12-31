@@ -1,7 +1,7 @@
 {
- "feedAt": "2026-12-31T06:33:12Z",
- "statusAt": "2026-12-31T06:34:06Z",
- "expiresAt": "2026-12-31T07:35:32Z",
+ "feedAt": "2026-12-31T15:18:12Z",
+ "statusAt": "2026-12-31T15:20:02Z",
+ "expiresAt": "2026-12-31T16:21:58Z",
  "feedOk": true,
  "statusOk": true,
  "feedReason": "",
@@ -15,11 +15,22 @@
  },
  "schema": "reset-radar-v1",
  "source": "https://codex-reset.com/",
- "now": "2026-12-31T06:34:33Z",
- "nextCheckAt": "2026-12-31T07:17:00Z",
- "checkedAt": "2026-12-31T06:34:33Z",
- "lastSuccessAt": "2026-12-31T06:34:33Z",
+ "now": "2026-12-31T15:20:58Z",
+ "nextCheckAt": "2026-12-31T16:17:00Z",
+ "checkedAt": "2026-12-31T15:20:58Z",
+ "lastSuccessAt": "2026-12-31T15:20:58Z",
  "posts": [
+  {
+   "id": "2138543053027909717",
+   "at": "2026-12-31T07:49:30Z",
+   "text": "@rileybrown @OpenAI @JustinBleuel Dream team",
+   "zh": "@rileybrown @OpenAI @JustinBleuel 梦之队",
+   "url": "https://x.com/thsottiaux/status/2138543053027909717",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
   {
    "id": "2138520861238043114",
    "at": "2026-12-31T06:21:19Z",
@@ -1430,9 +1441,9 @@
   }
  ],
  "watermarks": {
-  "feed": "2026-12-31T06:33:12Z",
-  "newest": "2026-12-31T06:21:19Z",
-  "status": "2026-12-31T06:34:06Z"
+  "feed": "2026-12-31T15:18:12Z",
+  "newest": "2026-12-31T07:49:30Z",
+  "status": "2026-12-31T15:20:02Z"
  },
- "allowedAt": "2026-12-31T06:35:32.819194+00:00"
+ "allowedAt": "2026-12-31T15:21:58.435960+00:00"
 }
