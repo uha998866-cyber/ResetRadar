@@ -1,25 +1,113 @@
 {
- "feedAt": "2026-12-30T23:38:12Z",
- "statusAt": "2026-12-30T23:40:01Z",
- "expiresAt": "2026-12-31T00:41:25Z",
+ "feedAt": "2026-12-31T06:33:12Z",
+ "statusAt": "2026-12-31T06:34:06Z",
+ "expiresAt": "2026-12-31T07:35:32Z",
  "feedOk": true,
  "statusOk": true,
  "feedReason": "",
  "statusReason": "",
  "reason": "",
  "decision": {
-  "kind": "none",
-  "reason": "近 24 小时内未发现有效的重置预告。",
+  "kind": "pending",
+  "reason": "近期提到了重置，但没有核实到明确有效的安排。",
   "postId": null,
   "deadline": null
  },
  "schema": "reset-radar-v1",
  "source": "https://codex-reset.com/",
- "now": "2026-12-30T23:40:25Z",
- "nextCheckAt": "2026-12-31T00:17:00Z",
- "checkedAt": "2026-12-30T23:40:25Z",
- "lastSuccessAt": "2026-12-30T23:40:25Z",
+ "now": "2026-12-31T06:34:33Z",
+ "nextCheckAt": "2026-12-31T07:17:00Z",
+ "checkedAt": "2026-12-31T06:34:33Z",
+ "lastSuccessAt": "2026-12-31T06:34:33Z",
  "posts": [
+  {
+   "id": "2138520861238043114",
+   "at": "2026-12-31T06:21:19Z",
+   "text": "@rileybrown @OpenAI Hi",
+   "zh": "@rileybrown @OpenAI 你好",
+   "url": "https://x.com/thsottiaux/status/2138520861238043114",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2138509895813218755",
+   "at": "2026-12-31T05:37:45Z",
+   "text": "Also, used to love watching your stream. Thanks for all the great hours of fun.",
+   "zh": "另外，以前也很喜欢看你的直播。感谢你带来的那些充满乐趣的美好时光。",
+   "url": "https://x.com/thsottiaux/status/2138509895813218755",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2138509638547222619",
+   "at": "2026-12-31T05:36:44Z",
+   "text": "Tomorrow = Reset",
+   "zh": "明天 = 重置",
+   "url": "https://x.com/thsottiaux/status/2138509638547222619",
+   "kind": "hint",
+   "reason": "提到了重置，但没有可核实的具体安排或完成声明。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2138490146693820855",
+   "at": "2026-12-31T04:19:16Z",
+   "text": "@LDT0545 it’s okay tobi",
+   "zh": "@LDT0545 没关系，tobi",
+   "url": "https://x.com/thsottiaux/status/2138490146693820855",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2138488687654748540",
+   "at": "2026-12-31T04:13:28Z",
+   "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+   "zh": "我们深表歉意。 我们在12月发布的产品数量，本应向大家进行更透明的说明。在短短几周内先后发布 GPT-6.3 Astra、原生音视频理解能力、Codex 中的 Persistent mode、Skydive、GPT-Live-1.2 以及 GPT-Ada，这确实有些过度了，无论我们的理由是什么。 我们为 Astra 提供了 3 倍的使用额度。随后我注意到随着大家的使用，该数值正在下降，于是我多次进行了干预。 你不应该为了弄清楚今晚是否能按时睡觉而不得不去关注 X 上的通知。我认为这不合理，你们理应获得更好的开发者体验。 你们中的许多人都在问这是怎么发生的。在这里，是由人工决定何时重置你们的速率限制（rate limits）的。在这种特殊情况下，那个“人工”就是我。 在查看日志后，我可以确认，在我不去禁用它之前，速率限制一直都在按预期工作。 我知道，当我声称那是今年最后一次重置时，你们中的一些人对我失去了信任。我理解，仅凭一句道歉无法解决这个问题。为了保持完全透明，在宣布那是今年最后一次重置时，我其实已经安排了另一次重置。明天见。",
+   "url": "https://x.com/thsottiaux/status/2138488687654748540",
+   "kind": "hint",
+   "reason": "提到了重置，但没有可核实的具体安排或完成声明。",
+   "source": "timeline",
+   "reply": false
+  },
+  {
+   "id": "2138435659216089127",
+   "at": "2026-12-31T00:42:46Z",
+   "text": "@itssotsot OpenAI",
+   "zh": "@itssotsot OpenAI",
+   "url": "https://x.com/thsottiaux/status/2138435659216089127",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2138433617319936035",
+   "at": "2026-12-31T00:34:39Z",
+   "text": "@threejs Three.js 🤜 🤛 Codex\n\n(sound on, headphones even better) https://t.co/aVj84BVFya",
+   "zh": "@threejs Three.js 🤜 🤛 Codex (开启声音，戴上耳机效果更佳) https://t.co/aVj84BVFya",
+   "url": "https://x.com/thsottiaux/status/2138433617319936035",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2138427656140116438",
+   "at": "2026-12-31T00:10:57Z",
+   "text": "Not today, not today",
+   "zh": "不是今天，不是今天",
+   "url": "https://x.com/thsottiaux/status/2138427656140116438",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
   {
    "id": "2138418160546218012",
    "at": "2026-12-30T23:33:14Z",
@@ -1342,9 +1430,9 @@
   }
  ],
  "watermarks": {
-  "feed": "2026-12-30T23:38:12Z",
-  "newest": "2026-12-30T23:33:14Z",
-  "status": "2026-12-30T23:40:01Z"
+  "feed": "2026-12-31T06:33:12Z",
+  "newest": "2026-12-31T06:21:19Z",
+  "status": "2026-12-31T06:34:06Z"
  },
- "allowedAt": "2026-12-30T23:41:25.164720+00:00"
+ "allowedAt": "2026-12-31T06:35:32.819194+00:00"
 }
