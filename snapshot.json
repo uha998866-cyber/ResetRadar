@@ -1,7 +1,7 @@
 {
- "feedAt": "2026-12-31T15:18:12Z",
- "statusAt": "2026-12-31T15:20:02Z",
- "expiresAt": "2026-12-31T16:21:58Z",
+ "feedAt": "2026-12-31T21:51:12Z",
+ "statusAt": "2026-12-31T21:52:51Z",
+ "expiresAt": "2026-12-31T22:54:35Z",
  "feedOk": true,
  "statusOk": true,
  "feedReason": "",
@@ -15,11 +15,44 @@
  },
  "schema": "reset-radar-v1",
  "source": "https://codex-reset.com/",
- "now": "2026-12-31T15:20:58Z",
- "nextCheckAt": "2026-12-31T16:17:00Z",
- "checkedAt": "2026-12-31T15:20:58Z",
- "lastSuccessAt": "2026-12-31T15:20:58Z",
+ "now": "2026-12-31T21:53:35Z",
+ "nextCheckAt": "2026-12-31T22:17:00Z",
+ "checkedAt": "2026-12-31T21:53:35Z",
+ "lastSuccessAt": "2026-12-31T21:53:35Z",
  "posts": [
+  {
+   "id": "2138708920264990785",
+   "at": "2026-12-31T18:48:36Z",
+   "text": "Great questions. Let me go through them one by one\n\n> You mentioned the data reached your servers but went unused. Was that data retained anywhere, including logs or backups? And will previously collected data be permanently deleted?\n\nData was stored without processing. All data that unintentionally made it to our servers is in the process of being deleted and that deletion will be completed today.\n\n> Also, when did OpenAI first become aware of this issue?\n\nWe became aware of it a couple of hours ago some time after 7:30am, after which the investigation immediately started to understand the issue. We receive a too many GitHub issues to go through, but I am looking with the team for better ways to surface issues filed that are related to privacy & security.\n\n> Given that this dates back to June, will affected users be able to determine what information was collected from their machines?\n\nWe're deleting the data that made it to the servers by mistake and will not retain the data or any information about the data itself, which means that we won't be able to provide this information.",
+   "zh": "非常好的问题。让我逐一回答。 > 您提到数据已到达您的服务器但未被使用。这些数据是否保存在任何地方，包括日志或备份？之前收集的数据会被永久删除吗？ 数据在未经过处理的情况下被存储。所有无意中进入我们服务器的数据正在删除过程中，删除工作将于今天完成。 > 另外，OpenAI 是何时首次发现此问题的？ 我们在今天上午 7:30 之后的几个小时前意识到了这个问题，随后立即开始了调查以了解问题所在。我们收到的 GitHub issue 太多，难以一一处理，但我正与团队一起寻找更好的方法，以便更有效地发现与隐私和安全相关的已提交问题。 > 鉴于这可以追溯到 6 月，受影响的用户能否确定从他们的机器中收集了哪些信息？ 我们正在删除误传到服务器的数据，并且不会保留这些数据或任何关于数据本身的信息，这意味着我们将无法提供此类信息。",
+   "url": "https://x.com/thsottiaux/status/2138708920264990785",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": false
+  },
+  {
+   "id": "2138705787627417750",
+   "at": "2026-12-31T18:36:09Z",
+   "text": "@danyafobead This is not the right time for jokes, but it is a good one.",
+   "zh": "@danyafobead 现在不是开玩笑的时候，但这确实是个好笑的笑话。",
+   "url": "https://x.com/thsottiaux/status/2138705787627417750",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2138705110570336332",
+   "at": "2026-12-31T18:33:28Z",
+   "text": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\n\nAs part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.",
+   "zh": "在 https://t.co/zSr65Ut903 上 首先，如果您在 Codex 中关闭了训练功能，我们不会使用您的数据来训练我们的模型。无论客户端向我们发送什么，我们都会在服务器端强制执行此规定。我们也已确认此处也遵守了这一规定。 现在，关于 Git diffs。我刚刚与团队一起审查了代码。在 6 月，我们在 Codex 应用中发布了一个 bug，导致即使在关闭了分析功能的情况下，应用仍会在一轮对话后向我们的服务器发送本地代码更改。处理对话后 Git diffs 的代码采用了与我们其他分析功能不同的路径，从而遗漏了相关的检查。数据会到达服务器，但随后不会被使用。总的来说，这是一个非常不幸的错误，不符合预期的行为。 我们已经禁用了该功能，并部署了服务器端更改以丢弃这些事件。我们还在重构处理这些设置的方式，以确保单个功能不会意外绕过它们。 作为其中的一部分，我们将进行审计，看看是否还遗漏了其他内容，并将随后公布在设置开启时预定收集的分析列表。我们的意图是，除了智能体正常运行所绝对必需的数据收集外，您可以禁用所有其他数据收集。",
+   "url": "https://x.com/thsottiaux/status/2138705110570336332",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": false
+  },
   {
    "id": "2138543053027909717",
    "at": "2026-12-31T07:49:30Z",
@@ -1441,9 +1474,9 @@
   }
  ],
  "watermarks": {
-  "feed": "2026-12-31T15:18:12Z",
-  "newest": "2026-12-31T07:49:30Z",
-  "status": "2026-12-31T15:20:02Z"
+  "feed": "2026-12-31T21:51:12Z",
+  "newest": "2026-12-31T18:48:36Z",
+  "status": "2026-12-31T21:52:51Z"
  },
- "allowedAt": "2026-12-31T15:21:58.435960+00:00"
+ "allowedAt": "2026-12-31T21:54:35.869159+00:00"
 }
