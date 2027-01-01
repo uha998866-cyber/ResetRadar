@@ -1,7 +1,7 @@
 {
- "feedAt": "2026-12-31T21:51:12Z",
- "statusAt": "2026-12-31T21:52:51Z",
- "expiresAt": "2026-12-31T22:54:35Z",
+ "feedAt": "2027-01-01T02:44:12Z",
+ "statusAt": "2027-01-01T02:46:24Z",
+ "expiresAt": "2027-01-01T03:48:14Z",
  "feedOk": true,
  "statusOk": true,
  "feedReason": "",
@@ -15,11 +15,33 @@
  },
  "schema": "reset-radar-v1",
  "source": "https://codex-reset.com/",
- "now": "2026-12-31T21:53:35Z",
- "nextCheckAt": "2026-12-31T22:17:00Z",
- "checkedAt": "2026-12-31T21:53:35Z",
- "lastSuccessAt": "2026-12-31T21:53:35Z",
+ "now": "2027-01-01T02:47:14Z",
+ "nextCheckAt": "2027-01-01T03:17:00Z",
+ "checkedAt": "2027-01-01T02:47:14Z",
+ "lastSuccessAt": "2027-01-01T02:47:14Z",
  "posts": [
+  {
+   "id": "2138805081932001443",
+   "at": "2027-01-01T01:10:43Z",
+   "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https://t.co/U3VdjwTKr7",
+   "zh": "祝愿欧洲和亚洲的所有人新年快乐。很快，全世界也将迎来新年。让我们共同期待精彩的 2027 年。尽情享受完整的用量重置，以一种时尚的方式开启新的一年。https://t.co/U3VdjwTKr7",
+   "url": "https://x.com/thsottiaux/status/2138805081932001443",
+   "kind": "hint",
+   "reason": "提到了重置，但没有可核实的具体安排或完成声明。",
+   "source": "timeline",
+   "reply": false
+  },
+  {
+   "id": "2138759663550452084",
+   "at": "2026-12-31T22:10:14Z",
+   "text": "5pm PST",
+   "zh": "太平洋标准时间下午5点",
+   "url": "https://x.com/thsottiaux/status/2138759663550452084",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": false
+  },
   {
    "id": "2138708920264990785",
    "at": "2026-12-31T18:48:36Z",
@@ -1474,9 +1496,9 @@
   }
  ],
  "watermarks": {
-  "feed": "2026-12-31T21:51:12Z",
-  "newest": "2026-12-31T18:48:36Z",
-  "status": "2026-12-31T21:52:51Z"
+  "feed": "2027-01-01T02:44:12Z",
+  "newest": "2027-01-01T01:10:43Z",
+  "status": "2027-01-01T02:46:24Z"
  },
- "allowedAt": "2026-12-31T21:54:35.869159+00:00"
+ "allowedAt": "2027-01-01T02:48:14.692979+00:00"
 }
