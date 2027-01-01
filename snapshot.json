@@ -1,7 +1,7 @@
 {
- "feedAt": "2027-01-01T02:44:12Z",
- "statusAt": "2027-01-01T02:46:24Z",
- "expiresAt": "2027-01-01T03:48:14Z",
+ "feedAt": "2027-01-01T11:13:12Z",
+ "statusAt": "2027-01-01T11:14:32Z",
+ "expiresAt": "2027-01-01T12:15:32Z",
  "feedOk": true,
  "statusOk": true,
  "feedReason": "",
@@ -15,11 +15,77 @@
  },
  "schema": "reset-radar-v1",
  "source": "https://codex-reset.com/",
- "now": "2027-01-01T02:47:14Z",
- "nextCheckAt": "2027-01-01T03:17:00Z",
- "checkedAt": "2027-01-01T02:47:14Z",
- "lastSuccessAt": "2027-01-01T02:47:14Z",
+ "now": "2027-01-01T11:14:33Z",
+ "nextCheckAt": "2027-01-01T11:17:00Z",
+ "checkedAt": "2027-01-01T11:14:33Z",
+ "lastSuccessAt": "2027-01-01T11:14:33Z",
  "posts": [
+  {
+   "id": "2138919977566765506",
+   "at": "2027-01-01T08:47:16Z",
+   "text": "@davis7 Theo started a lab?",
+   "zh": "@davis7 Theo 开始办实验室了？",
+   "url": "https://x.com/thsottiaux/status/2138919977566765506",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2138881242385063951",
+   "at": "2027-01-01T06:13:21Z",
+   "text": "@KritiDiaries Hello, feedback please.",
+   "zh": "@KritiDiaries 你好，请提供反馈。",
+   "url": "https://x.com/thsottiaux/status/2138881242385063951",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2138880616880095266",
+   "at": "2027-01-01T06:10:52Z",
+   "text": "@LH You're supposed to use 6.3",
+   "zh": "@LH 你应该使用 6.3",
+   "url": "https://x.com/thsottiaux/status/2138880616880095266",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2138880492208574536",
+   "at": "2027-01-01T06:10:22Z",
+   "text": "@stephendayai Update on deletion, we've gone through the setup and have started batch deletion. This will take an estimate of 5 days to complete at current pace and we're looking at ways to speed it up.",
+   "zh": "@stephendayai 关于删除进度的更新：我们已经完成了设置并开始进行批量删除。按照目前的进度，预计需要 5 天时间完成，我们正在寻找加速的方法。",
+   "url": "https://x.com/thsottiaux/status/2138880492208574536",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2138862147052646419",
+   "at": "2027-01-01T04:57:28Z",
+   "text": "Keep the mystery alive",
+   "zh": "保持神秘感",
+   "url": "https://x.com/thsottiaux/status/2138862147052646419",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2138859167104557308",
+   "at": "2027-01-01T04:45:38Z",
+   "text": "It’s been a pretty expensive but fun week",
+   "zh": "这一周花了不少钱，但过得很开心",
+   "url": "https://x.com/thsottiaux/status/2138859167104557308",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
   {
    "id": "2138805081932001443",
    "at": "2027-01-01T01:10:43Z",
@@ -1496,9 +1562,9 @@
   }
  ],
  "watermarks": {
-  "feed": "2027-01-01T02:44:12Z",
-  "newest": "2027-01-01T01:10:43Z",
-  "status": "2027-01-01T02:46:24Z"
+  "feed": "2027-01-01T11:13:12Z",
+  "newest": "2027-01-01T08:47:16Z",
+  "status": "2027-01-01T11:14:32Z"
  },
- "allowedAt": "2027-01-01T02:48:14.692979+00:00"
+ "allowedAt": "2027-01-01T11:15:32.742488+00:00"
 }
