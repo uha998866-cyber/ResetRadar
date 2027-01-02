@@ -1,7 +1,7 @@
 {
- "feedAt": "2027-01-02T00:44:12Z",
- "statusAt": "2027-01-02T00:45:02Z",
- "expiresAt": "2027-01-02T01:46:26Z",
+ "feedAt": "2027-01-02T07:46:12Z",
+ "statusAt": "2027-01-02T07:47:12Z",
+ "expiresAt": "2027-01-02T08:48:31Z",
  "feedOk": true,
  "statusOk": true,
  "feedReason": "",
@@ -15,11 +15,33 @@
  },
  "schema": "reset-radar-v1",
  "source": "https://codex-reset.com/",
- "now": "2027-01-02T00:45:26Z",
- "nextCheckAt": "2027-01-02T01:17:00Z",
- "checkedAt": "2027-01-02T00:45:26Z",
- "lastSuccessAt": "2027-01-02T00:45:26Z",
+ "now": "2027-01-02T07:47:31Z",
+ "nextCheckAt": "2027-01-02T08:17:00Z",
+ "checkedAt": "2027-01-02T07:47:31Z",
+ "lastSuccessAt": "2027-01-02T07:47:31Z",
  "posts": [
+  {
+   "id": "2139257967505821772",
+   "at": "2027-01-02T07:10:19Z",
+   "text": "What would you like to see us fix or ship in January? Let's see how many we can make happen.",
+   "zh": "您希望我们在 1 月份修复或发布哪些功能？让我们看看我们能实现多少。",
+   "url": "https://x.com/thsottiaux/status/2139257967505821772",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": false
+  },
+  {
+   "id": "2139179427842183326",
+   "at": "2027-01-02T01:58:14Z",
+   "text": "@mattyp Is that a Google model you're inhaling?",
+   "zh": "@mattyp 你是在吸入 Google 的模型吗？",
+   "url": "https://x.com/thsottiaux/status/2139179427842183326",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
   {
    "id": "2139132536202920400",
    "at": "2027-01-01T22:51:54Z",
@@ -1617,9 +1639,9 @@
   }
  ],
  "watermarks": {
-  "feed": "2027-01-02T00:44:12Z",
-  "newest": "2027-01-01T22:51:54Z",
-  "status": "2027-01-02T00:45:02Z"
+  "feed": "2027-01-02T07:46:12Z",
+  "newest": "2027-01-02T07:10:19Z",
+  "status": "2027-01-02T07:47:12Z"
  },
- "allowedAt": "2027-01-02T00:46:26.269323+00:00"
+ "allowedAt": "2027-01-02T07:48:31.426779+00:00"
 }
