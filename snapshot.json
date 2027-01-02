@@ -1,7 +1,7 @@
 {
- "feedAt": "2027-01-01T18:52:12Z",
- "statusAt": "2027-01-01T18:54:23Z",
- "expiresAt": "2027-01-01T19:55:39Z",
+ "feedAt": "2027-01-02T00:44:12Z",
+ "statusAt": "2027-01-02T00:45:02Z",
+ "expiresAt": "2027-01-02T01:46:26Z",
  "feedOk": true,
  "statusOk": true,
  "feedReason": "",
@@ -15,11 +15,66 @@
  },
  "schema": "reset-radar-v1",
  "source": "https://codex-reset.com/",
- "now": "2027-01-01T18:54:39Z",
- "nextCheckAt": "2027-01-01T19:17:00Z",
- "checkedAt": "2027-01-01T18:54:39Z",
- "lastSuccessAt": "2027-01-01T18:54:39Z",
+ "now": "2027-01-02T00:45:26Z",
+ "nextCheckAt": "2027-01-02T01:17:00Z",
+ "checkedAt": "2027-01-02T00:45:26Z",
+ "lastSuccessAt": "2027-01-02T00:45:26Z",
  "posts": [
+  {
+   "id": "2139132536202920400",
+   "at": "2027-01-01T22:51:54Z",
+   "text": "@nishffx We’re having a look. Also see DM",
+   "zh": "@nishffx 我们正在查看。另请查看私信",
+   "url": "https://x.com/thsottiaux/status/2139132536202920400",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2139126415882944938",
+   "at": "2027-01-01T22:27:35Z",
+   "text": "@JamesPoetzscher I suspect that you suspect without knowing much",
+   "zh": "@JamesPoetzscher 我怀疑你在了解不多的时候就在怀疑",
+   "url": "https://x.com/thsottiaux/status/2139126415882944938",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2139094921131041121",
+   "at": "2027-01-01T20:22:26Z",
+   "text": "Sir, I’m in charge of resets",
+   "zh": "先生，我负责重置工作",
+   "url": "https://x.com/thsottiaux/status/2139094921131041121",
+   "kind": "hint",
+   "reason": "提到了重置，但没有可核实的具体安排或完成声明。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2139094703127871618",
+   "at": "2027-01-01T20:21:34Z",
+   "text": "@gabriel1 Tell me more. What are you hoping for more specifically?",
+   "zh": "@gabriel1 跟我多说一点。你具体希望得到什么？",
+   "url": "https://x.com/thsottiaux/status/2139094703127871618",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": true
+  },
+  {
+   "id": "2139094543618515440",
+   "at": "2027-01-01T20:20:56Z",
+   "text": "It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.",
+   "zh": "现在是2027年，还没有发布任何新模型。好奇未来的一年会是什么样子。充满了机遇。",
+   "url": "https://x.com/thsottiaux/status/2139094543618515440",
+   "kind": "other",
+   "reason": "未明确提及额度重置。",
+   "source": "timeline",
+   "reply": false
+  },
   {
    "id": "2138919977566765506",
    "at": "2027-01-01T08:47:16Z",
@@ -1562,9 +1617,9 @@
   }
  ],
  "watermarks": {
-  "feed": "2027-01-01T18:52:12Z",
-  "newest": "2027-01-01T08:47:16Z",
-  "status": "2027-01-01T18:54:23Z"
+  "feed": "2027-01-02T00:44:12Z",
+  "newest": "2027-01-01T22:51:54Z",
+  "status": "2027-01-02T00:45:02Z"
  },
- "allowedAt": "2027-01-01T18:55:39.735421+00:00"
+ "allowedAt": "2027-01-02T00:46:26.269323+00:00"
 }
